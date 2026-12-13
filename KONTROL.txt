@@ -1,0 +1,3 @@
+Bağımsız çalıştırma kontrolü — 10.12.2026
+Notebook hesaplama hücreleri orijinal veri ZIP dosyasıyla çalıştırıldı. Colab yükleme/indirme hücreleri yerine yerel dosya kullanıldı. Dört model eğitildi; üç grafik ve CSV yeniden üretildi. İlk üç modelin tüm metrikleri orijinal sonuçlarla eşleşti. XGBoost doğruluk: orijinal 0.9880, yeniden 0.9875; F1: 0.8032786885 / 0.8031496063. Farkın kesin nedeni doğrulanmadı. Orijinal Colab çıktıları değiştirilmedi.
+Yeniden çalıştırma ortamı: pandas 2.2.3, numpy 2.3.5, scikit-learn 1.8.0, matplotlib 3.10.8, xgboost 3.1.3. Orijinal sürümler requirements.txt dosyasındadır. Aynı sürümlerle birebir yeniden üretim henüz doğrulanmadı.

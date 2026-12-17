@@ -6,4 +6,3 @@ Yerel kullanım: `pip install -r requirements.txt`, ardından `python experiment
 
 Lojistik model: doğruluk %98.51, duyarlılık %63.55, F1 %69.87. 25 risk dönemine ulaşan motorun 19'unda doğru alarm. Simülasyon sonuçları saha başarısını kanıtlamaz.
 
-Veri arşivi: https://github.com/DemetraAS/C-MAPSS
